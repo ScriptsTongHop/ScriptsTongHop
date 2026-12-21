@@ -1,0 +1,75 @@
+{
+  "username": "ScriptsTongHop",
+  "name": "Chí Hiếu",
+  "role": "Hobby developer & Roblox scripter",
+  "location": "Nghệ An, Việt Nam",
+  "photo": "avatar.jpg",
+  "photoCrop": null,
+  "about": [
+    {
+      "message": "build: đi học",
+      "date": "today"
+    },
+    {
+      "message": "learn: Toán",
+      "date": "this week"
+    },
+    {
+      "message": "ship: project Roblox",
+      "date": "last month"
+    },
+    {
+      "message": "init: bắt đầu code",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    "Roblox",
+    "Luau",
+    "Lua",
+    "Git",
+    "GitHub",
+    "Termux",
+    "Android"
+  ],
+  "projects": [
+    {
+      "name": "Tết",
+      "link": "https://github.com/ScriptsTongHop?tab=repositories",
+      "description": "Project chủ đề Tết.",
+      "language": "Luau",
+      "tags": [
+        "Tết"
+      ]
+    },
+    {
+      "name": "Xe điện",
+      "link": "https://github.com/ScriptsTongHop?tab=repositories",
+      "description": "Project về xe điện.",
+      "language": "Luau",
+      "tags": [
+        "xe điện"
+      ]
+    },
+    {
+      "name": "Roblox",
+      "link": "https://github.com/ScriptsTongHop?tab=repositories",
+      "description": "Project và script cho Roblox.",
+      "language": "Luau",
+      "tags": [
+        "Roblox",
+        "script"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ScriptsTongHop"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:buichihieu190212@gmail.com"
+    }
+  ]
+}
