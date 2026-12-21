@@ -91,6 +91,7 @@ async function svg(w, h, theme, title, draw, sample = false) {
 /* ---------- photo ---------- */
 // Returns 1600 cells: null for background, otherwise brightness 0..1.
 async function portrait() {
+  try { return JSON.parse(await readFile(path('face.json'), 'utf8')); } catch (e) { if (e.code !== 'ENOENT') throw e; }
   const file = path(config.photo);
   try { await access(file); } catch {
     console.log(`No ${config.photo} in profile/: drawing a placeholder silhouette.`);
